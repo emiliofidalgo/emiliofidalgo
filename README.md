@@ -14,20 +14,6 @@ I am an **Associate Professor** at the Department of Mathematics and Computer Sc
 
 ---
 
-## 📊 GitHub Statistics
-
-Here you can see a dynamic summary of my activity and the languages I use the most in my projects:
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emiliofidalgo&show_icons=true&theme=vivid&count_private=true" alt="Emilio's GitHub Stats" height="190px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emiliofidalgo&layout=compact&theme=vivid" alt="Emilio's Most Used Languages" height="190px"/>
-</p>
-
----
-
 ## 📬 Contact
 
-If you are a student, researcher, or interested in any academic or technological collaboration, feel free to reach out:
-
-*   🌐 **Personal Website:** [emiliofidalgo.github.io](https://emiliofidalgo.github.io/)
-*   🏫 **Institutional:** You can find me at the Anselm Turmeda Building, Office 146, UIB Campus (University of the Balearic Islands) 07122 Palma de Mallorca, Spain.
+If you are a student, researcher, or interested in any academic or technological collaboration, feel free to reach out.

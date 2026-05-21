@@ -1,7 +1,7 @@
 # Hi there! I'm Emilio Garcia-Fidalgo! 👋
 
 [![Website](https://img.shields.io/badge/Website-emiliofidalgo.github.io-blue?style=for-the-badge&logo=google-chrome&logoColor=white)](https://emiliofidalgo.github.io/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=n1lq73sAAAAJ)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=LobrsfEAAAAJ)
 
 ---
 
